@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Esteban&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Esteban&family=Gruppo&display=swap');
+
+*{
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    
+}
+
+body{
+    background-color: #DDDAD3;
+}
+
+.header{
+    background-color: #3B4352;
+
+    padding-top: 25px;
+    padding-bottom:25px;
+    text-align: center;
+
+}
+.logo1{
+    margin-left: 45%;
+    margin-right: 70%;
+    padding-bottom: 20px;
+    display: inline-block;
+}
+.logo2{
+    margin-left: 20px;
+    margin-right: 70%;
+    padding-bottom: 20px;
+    display: inline-block;
+}
+
+a{
+    color: rgba(0, 0, 0, 0.907);
+    text-decoration:none;
+    margin-right: 10px;
+}
+.botao-cinza{
+    background-color: #707D93;
+    color:white;
+    border-radius: 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+    padding: 10px;
+}
+.banner{
+    background-image:url("../img/banner-infora.png");
+    background-color: #E1E5F7;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    text-align: center;
+    padding-top: 100px;
+    margin-left: 50px;
+    margin-top: 30px;
+    margin-right: 30px;
+    margin-bottom: 20px;
+    height: 451px;
+     width: 1391;
+    background-size: cover;
+    background-position: center;
+}
+  
+.imgport1{
+    width: 454px;
+    height: 502px;
+    display: inline-block;
+    margin-left: 250px;
+    margin-right: 50px;
+    margin-bottom: 40px;
+}
+
+.imgport2{
+    width: 454px;
+    height: 502px;
+    display: inline-block;
+    margin-left: 20px;
+    margin-right: 50px;
+    margin-bottom: 40px;
+}
+
+.portifolio{
+    padding: 50px;
+}
+
+.titulo{
+    background-color: #707D93;
+    font-family: "Gruppo", sans-serif;
+     border-radius: 15px;
+    color:rgb(0, 0, 0);
+    font-size: 60px;
+    text-align: center;
+    font-weight: lighter;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    padding-right: 10px;
+    padding: 10px;
+    margin-right: 450px;
+    margin-left:    450px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+p{
+    font-family:"Gruppo", sans-serif;;
+    font-weight: ligth ;
+    margin-bottom: 10px;
+    color: #26292e;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+h4{
+         font-family:"Esteban", sans-serif;;
+        color: #26292e;
+        font-size: 30px;
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 25px;
+}
+
+.logos{
+    width: 258px;
+    height: 253px;
+    display: inline-block;
+    margin-left: 120px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+}
+.logos2{
+    width: 258px;
+    height: 253px;
+    display: inline-block;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+}
+.branding{
+    width: 350px;
+    height: 400px;
+    display: inline-block;
+    margin-left: 370px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+}
+.branding2{
+    width: 350px;
+    height: 400px;
+    display: inline-block;
+    margin-left: 30px;
+    margin-right: 250px;
+    margin-bottom: 40px;
+    }
+.embalagem{
+     width: 350px;
+    height: 400px;
+    display: inline-block;
+    margin-left: 590px;
+    margin-right: 400px;
+    margin-bottom: 40px;;
+}
+input{
+    border: 1px solid #424E66;
+    background-color: #CFCECD;
+    border-radius: 8px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-right: 80px;
+    padding-left: 80px;
+    margin: 10px;
+    margin-top: 15px;
+     box-shadow: rgba(118, 118, 118, 0.3) 2px 4px 9px 0px
+
+}
+.botao{
+     background-color: #707D93;
+    color:white;
+     border-radius: 8px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-right: 60px;
+    padding-left: 60px;
+    margin:10px;
+    margin-top: 30px;
+
+    border: 0;
+}
+.cotacao{
+    text-align: center ;
+}
+.rodape{
+   background-color: #3B4352;
+    text-align: center;
+    padding-top: 85px;
+    padding-bottom: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+select{
+    border: 1px solid #424E66;
+    background-color:#CFCECD;
+    border-radius: 8px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-right: 120px;
+    padding-left: 120px;
+    margin: 10px;
+    margin-top: 15px;
+     box-shadow: rgba(118, 118, 118, 0.3) 2px 4px 9px 0px
+
+}
+.pergunta{
+    font-family:"Gruppo", sans-serif;;
+    font-weight: ligth ;
+    font-size: 15px;
+    color: #26292e;
+    margin-top: 10px;
+    margin-right: 254px;
+}
+.pergunta2{
+    font-family:"Gruppo", sans-serif;;
+    font-weight: ligth ;
+    font-size: 15px;
+    color: #26292e;
+    margin-top: 10px;
+    margin-right: 210px;
+}
+
+.texto-branco{
+    color: #DDDAD3;
+}
